@@ -3,7 +3,7 @@
 
 ## 1. Development Functions
 
-1. 7 Block Random Generating (Essential)
+1. [7 Block Random Generating (Essential)](https://github.com/TripleHwang/Project-2/wiki/7-Blocks-Random-Generating)
 2. Drop (Essential)
 3. Rotate (Essential)
 4. Keep Droped Block (Essential)
