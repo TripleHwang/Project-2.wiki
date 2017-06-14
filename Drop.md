@@ -5,4 +5,8 @@
 테트리스에서 너무 당연한 부분이므로 찍지 않겠습니다.
 
 ## 3. 코드 스크린샷
-![](https://github.com/TripleHwang/Project-2/blob/master/Images/write.PNG)
+1. Drop 함수
+
+![](https://github.com/TripleHwang/Project-2/blob/master/Images/2_2.PNG)
+
+한 칸씩 내려올 때마다 1점을 추가하고(헬모드에서는 3점) 충돌체크를 한 뒤에 충돌한다면(쌓여있는 블록에 닿는다면)블럭이 누적되도록 하고, R모두 채워진 행이 있다면 지우는 함수를 로드합니다.
