@@ -7,7 +7,7 @@
 2. [Drop (Essential)](https://github.com/TripleHwang/Project-2/wiki/Drop)
 3. [Rotate (Essential)](https://github.com/TripleHwang/Project-2/wiki/Rotate)
 4. [Keep Droped Block (Essential)](https://github.com/TripleHwang/Project-2/wiki/Keep-Droped-Block)
-5. Delete Full line (Essential)
+5. [Delete Full line (Essential)](https://github.com/TripleHwang/Project-2/wiki/Delete-Full-Line)
 6. Board
 7. Move Block
 8. Full Drop
