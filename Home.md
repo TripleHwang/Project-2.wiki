@@ -16,8 +16,8 @@
 11. [Game Over](https://github.com/TripleHwang/Project-2/wiki/Game-Over)
 12. [Glory Mod & Chance System](https://github.com/TripleHwang/Project-2/wiki/Glory-Mod-&-Chance-System)
 13. [Hell Mod & Random Generating System when Moves Block & Get More Score](https://github.com/TripleHwang/Project-2/wiki/Hell-Mod-&-Random-Generating-System-when-Moves-Block-&-Get-More-Score)
-14. [Very Strange Mod]
-15. [Cool BGM]
+14. [Very Strange Mod](https://github.com/TripleHwang/Project-2/wiki/Very-Strange-Mod)
+15. [Cool BGM](https://github.com/TripleHwang/Project-2/wiki/Cool-BGM)
 
 
 ## 2. Used & Using tools
