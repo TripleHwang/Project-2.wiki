@@ -8,16 +8,16 @@
 3. [Rotate (Essential)](https://github.com/TripleHwang/Project-2/wiki/Rotate)
 4. [Keep Droped Block (Essential)](https://github.com/TripleHwang/Project-2/wiki/Keep-Droped-Block)
 5. [Delete Full line (Essential)](https://github.com/TripleHwang/Project-2/wiki/Delete-Full-Line)
-6. Board
-7. Move Block
-8. Full Drop
-9. Pause
-10. Info Message
-11. Game Over
-12. Glory Mod & Chance System
-13. Hell Mod & Random Generating System when Moves Block & Get More Score
-14. Very Strange Mod
-15. Cool BGM
+6. [Board](https://github.com/TripleHwang/Project-2/wiki/Board)
+7. [Move Block](https://github.com/TripleHwang/Project-2/wiki/Move-Block)
+8. [Full Drop](https://github.com/TripleHwang/Project-2/wiki/Full-Drop)
+9. [Pause](https://github.com/TripleHwang/Project-2/wiki/Pause)
+10. [Info Message](https://github.com/TripleHwang/Project-2/wiki/Info-Message-&-&UI)
+11. [Game Over]
+12. [Glory Mod & Chance System]
+13. [Hell Mod & Random Generating System when Moves Block & Get More Score]
+14. [Very Strange Mod]
+15. [Cool BGM]
 
 
 ## 2. Used & Using tools
