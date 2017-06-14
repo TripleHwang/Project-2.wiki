@@ -15,7 +15,7 @@
 10. [Info Message](https://github.com/TripleHwang/Project-2/wiki/Info-Message-&-UI)
 11. [Game Over](https://github.com/TripleHwang/Project-2/wiki/Game-Over)
 12. [Glory Mod & Chance System](https://github.com/TripleHwang/Project-2/wiki/Glory-Mod-&-Chance-System)
-13. [Hell Mod & Random Generating System when Moves Block & Get More Score](https://github.com/TripleHwang/Project-2/wiki/Hell-Mod-&-Random-Genetation-System-when-Moves-Block-&-Get-More-Score)
+13. [Hell Mod & Random Generating System when Moves Block & Get More Score](https://github.com/TripleHwang/Project-2/wiki/Hell-Mod-&-Random-Generating-System-when-Moves-Block-&-Get-More-Score)
 14. [Very Strange Mod]
 15. [Cool BGM]
 
