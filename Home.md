@@ -4,9 +4,9 @@
 ## 1. Development Functions
 
 1. [7 Block Random Generating (Essential)](https://github.com/TripleHwang/Project-2/wiki/7-Blocks-Random-Generating)
-2. [Drop (Essential)](https://github.com/TripleHwang/Project-2/wiki/Board)
+2. [Drop (Essential)](https://github.com/TripleHwang/Project-2/wiki/Drop)
 3. [Rotate (Essential)](https://github.com/TripleHwang/Project-2/wiki/Rotate)
-4. Keep Droped Block (Essential)
+4. [Keep Droped Block (Essential)]((https://github.com/TripleHwang/Project-2/wiki/Keep-Droped_Block)
 5. Delete Full line (Essential)
 6. Board
 7. Move Block
