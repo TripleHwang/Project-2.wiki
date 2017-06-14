@@ -1,0 +1,1 @@
+Hell Mod & Random Generating System when Moves Block & Get More Score
