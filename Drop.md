@@ -5,3 +5,4 @@
 테트리스에서 너무 당연한 부분이므로 찍지 않겠습니다.
 
 ## 3. 코드 스크린샷
+![](https://github.com/TripleHwang/Project-2/blob/master/Images/write.PNG)
