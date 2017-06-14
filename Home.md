@@ -26,9 +26,3 @@
 1. pygame
 2. randrange
 3. threading
-
-
-## 3. How to Use This App
-
-1. Download or Clone this Git. Go Game Directory
-2. Start OSS_Tetris.py
