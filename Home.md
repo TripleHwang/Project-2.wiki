@@ -1,7 +1,12 @@
 # OSS_Project2 Tetris Development Name Insane Tetris
 ### Computer Science & Engineering 2016003040 황한혁
 
-## 1. Development Functions
+## 1. Introduce
+
+기존의 테트리스에 간단한 모디피케이션들을 추가한 테트리스입니다. 각 모드별로 핵심 메카닉과 서브 기능들을 추가했습니다.
+
+
+## 2. Development Functions
 
 1. [7 Block Random Generating (Essential)](https://github.com/TripleHwang/Project-2/wiki/7-Blocks-Random-Generating)
 2. [Drop (Essential)](https://github.com/TripleHwang/Project-2/wiki/Drop)
