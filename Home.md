@@ -25,7 +25,7 @@
 15. [Cool BGM](https://github.com/TripleHwang/Project-2/wiki/Cool-BGM)
 
 
-## 2. Used & Using tools
+## 3. Used & Using tools
 
 # Using
 1. pygame
